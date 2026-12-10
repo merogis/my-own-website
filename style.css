@@ -36,6 +36,21 @@ h3
   font-style: normal;
 }
 
+h5
+{
+   padding-bottom: 1rem;
+  margin: 0 auto;
+  width: 57%;
+  text-align: center;
+  font-family: "Handjet", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "ELGR" 1,
+    "ELSH" 2
+}
+
 h4
 {
   padding-bottom: 1rem;
@@ -47,7 +62,7 @@ h4
   font-style: normal;
   font-variation-settings:
     "ELGR" 1,
-    "ELSH" 2;}
+    "ELSH" 2;
 }
 
 h3:after
@@ -79,6 +94,8 @@ p
   font-variation-settings:
     "ELGR" 1,
     "ELSH" 2;}
+
+
 
 .image
 {
@@ -112,17 +129,20 @@ p
   float: left;
 }
 
-.logo_container h2
+.logo_container a
+
 {
   color: white;
   height: 100%;
-  display: table-cell;
+  display: table;
   vertical-align: middle;
+  padding: 3.3rem 0;
 }
 .navigation
 {
   float: right;
   height: 100%;
+ 
 }
 
 .navigation a
@@ -138,12 +158,13 @@ p
 .navigation a li
 {
   display: table-cell;
-  vertical-align: top;
+  vertical-align: middle;
   height: 100%;
   color: rgb(201, 198, 198);
   text-decoration: none ;
    font-family: "Handjet", sans-serif;
   font-optical-sizing: auto;
+  font-size: 2rem;
   font-weight: <weight>;
   font-style: normal;
   font-variation-settings:
@@ -157,6 +178,7 @@ p
   text-decoration: none;
   font-family: "Handjet", sans-serif;
   font-optical-sizing: auto;
+  font-size: 2rem;
   font-weight: <weight>;
   font-style: normal;
   font-variation-settings:
